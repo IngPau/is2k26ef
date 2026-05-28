@@ -107,7 +107,7 @@ namespace Capa_Vista_Logista
 
             };
 
-
+            // SE CAMBIARON LAS APLICACIONES PERO NO FUNCIONÓ 
             foreach (var sub in mapaCatalogos.Values) sub.Enabled = false;
             foreach (var sub in mapaProcesos.Values) sub.Enabled = false;
             foreach (var sub in mapaReportes.Values) sub.Enabled = false;
