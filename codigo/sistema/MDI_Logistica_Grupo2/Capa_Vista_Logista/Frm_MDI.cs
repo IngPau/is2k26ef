@@ -183,7 +183,6 @@ namespace Capa_Vista_Logista
         private void creaciónDeUsuarioToolStripMenuItem_Click(object sender, EventArgs e)
         {
             Frm_Usuario frm = new Frm_Usuario();
-            frm.MdiParent = this;
             frm.Show();
         }
 
