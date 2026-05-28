@@ -175,5 +175,39 @@ namespace Capa_Vista_Logista
             Frm_Reportes m = new Frm_Reportes();
             m.Show();
         }
+
+        private void asignacionesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+        }
+
+        private void creaciónDeUsuarioToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_Usuario frm = new Frm_Usuario();
+            frm.MdiParent = this;
+            frm.Show();
+        }
+
+        private void bitácoraToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_Bitacora frm = new Frm_Bitacora();
+            frm.Show();
+        }
+
+        private void aplicaciónToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmAplicacion formAplicacion = new FrmAplicacion();
+            formAplicacion.Show();
+        }
+
+        private void cambiarContraseñaToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_cambiar_contrasena ventana = new Frm_cambiar_contrasena(Capa_Controlador_Seguridad.Cls_Usuario_Conectado.iIdUsuario);
+            ventana.Show();
+        }
+
+        private void seguridadToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

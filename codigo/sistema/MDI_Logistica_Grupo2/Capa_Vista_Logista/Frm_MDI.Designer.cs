@@ -45,6 +45,7 @@
             this.cambiarContraseñaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.creaciónDeUsuarioToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.mantenimiendoDeAplicacionesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.aplicaciónToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.Pnl_Superior.SuspendLayout();
             this.menuStrip1.SuspendLayout();
             this.statusStrip.SuspendLayout();
@@ -139,17 +140,20 @@
             this.asignacionesToolStripMenuItem.Name = "asignacionesToolStripMenuItem";
             this.asignacionesToolStripMenuItem.Size = new System.Drawing.Size(78, 24);
             this.asignacionesToolStripMenuItem.Text = "Ayudas";
+            this.asignacionesToolStripMenuItem.Click += new System.EventHandler(this.asignacionesToolStripMenuItem_Click);
             // 
             // seguridadToolStripMenuItem
             // 
             this.seguridadToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.bitácoraToolStripMenuItem,
             this.cambiarContraseñaToolStripMenuItem,
-            this.creaciónDeUsuarioToolStripMenuItem});
+            this.creaciónDeUsuarioToolStripMenuItem,
+            this.aplicaciónToolStripMenuItem});
             this.seguridadToolStripMenuItem.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.seguridadToolStripMenuItem.Name = "seguridadToolStripMenuItem";
             this.seguridadToolStripMenuItem.Size = new System.Drawing.Size(98, 24);
             this.seguridadToolStripMenuItem.Text = "Seguridad";
+            this.seguridadToolStripMenuItem.Click += new System.EventHandler(this.seguridadToolStripMenuItem_Click);
             // 
             // statusStrip
             // 
@@ -174,24 +178,34 @@
             this.bitácoraToolStripMenuItem.Name = "bitácoraToolStripMenuItem";
             this.bitácoraToolStripMenuItem.Size = new System.Drawing.Size(246, 26);
             this.bitácoraToolStripMenuItem.Text = "Bitácora";
+            this.bitácoraToolStripMenuItem.Click += new System.EventHandler(this.bitácoraToolStripMenuItem_Click);
             // 
             // cambiarContraseñaToolStripMenuItem
             // 
             this.cambiarContraseñaToolStripMenuItem.Name = "cambiarContraseñaToolStripMenuItem";
             this.cambiarContraseñaToolStripMenuItem.Size = new System.Drawing.Size(246, 26);
             this.cambiarContraseñaToolStripMenuItem.Text = "Cambiar Contraseña";
+            this.cambiarContraseñaToolStripMenuItem.Click += new System.EventHandler(this.cambiarContraseñaToolStripMenuItem_Click);
             // 
             // creaciónDeUsuarioToolStripMenuItem
             // 
             this.creaciónDeUsuarioToolStripMenuItem.Name = "creaciónDeUsuarioToolStripMenuItem";
             this.creaciónDeUsuarioToolStripMenuItem.Size = new System.Drawing.Size(246, 26);
             this.creaciónDeUsuarioToolStripMenuItem.Text = "Creación de Usuario";
+            this.creaciónDeUsuarioToolStripMenuItem.Click += new System.EventHandler(this.creaciónDeUsuarioToolStripMenuItem_Click);
             // 
             // mantenimiendoDeAplicacionesToolStripMenuItem
             // 
             this.mantenimiendoDeAplicacionesToolStripMenuItem.Name = "mantenimiendoDeAplicacionesToolStripMenuItem";
             this.mantenimiendoDeAplicacionesToolStripMenuItem.Size = new System.Drawing.Size(328, 26);
             this.mantenimiendoDeAplicacionesToolStripMenuItem.Text = "Mantenimiendo de Aplicaciones";
+            // 
+            // aplicaciónToolStripMenuItem
+            // 
+            this.aplicaciónToolStripMenuItem.Name = "aplicaciónToolStripMenuItem";
+            this.aplicaciónToolStripMenuItem.Size = new System.Drawing.Size(246, 26);
+            this.aplicaciónToolStripMenuItem.Text = "Aplicación";
+            this.aplicaciónToolStripMenuItem.Click += new System.EventHandler(this.aplicaciónToolStripMenuItem_Click);
             // 
             // Frm_MDI
             // 
@@ -242,5 +256,6 @@
         private System.Windows.Forms.ToolStripMenuItem bitácoraToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem cambiarContraseñaToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem creaciónDeUsuarioToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem aplicaciónToolStripMenuItem;
     }
 }
