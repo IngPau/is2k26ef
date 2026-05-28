@@ -119,7 +119,7 @@ namespace Capa_Vista_Logista
                 int idModulo = Convert.ToInt32(row["iFk_id_modulo"]);
                 int idAplicacion = Convert.ToInt32(row["iFk_id_aplicacion"]);
 
-                if (idModulo == 44 && idAplicacion >= 700 && idAplicacion <= 734)
+                if (idModulo == 8 && idAplicacion >= 700 && idAplicacion <= 800)
                 {
                     if (mapaCatalogos.ContainsKey(idAplicacion))
                         mapaCatalogos[idAplicacion].Enabled = true;
@@ -129,7 +129,7 @@ namespace Capa_Vista_Logista
                         mapaReportes[idAplicacion].Enabled = true;
                 }
 
-                if (idModulo == 4 && idAplicacion == 309)
+                if (idModulo == 8 && idAplicacion == 800)
                 {
                     menuItems[MenuOpciones.Seguridad].Enabled = true;
                 }
@@ -141,7 +141,7 @@ namespace Capa_Vista_Logista
                 int idModulo = Convert.ToInt32(row["iFk_id_modulo"]);
                 int idAplicacion = Convert.ToInt32(row["iFk_id_aplicacion"]);
 
-                if (idModulo == 44 && idAplicacion >= 700 && idAplicacion <= 734)
+                if (idModulo == 8 && idAplicacion >= 700 && idAplicacion <= 800)
                 {
                     if (mapaCatalogos.ContainsKey(idAplicacion))
                         mapaCatalogos[idAplicacion].Enabled = true;
@@ -151,7 +151,7 @@ namespace Capa_Vista_Logista
                         mapaReportes[idAplicacion].Enabled = true;
                 }
 
-                if (idModulo == 4 && idAplicacion == 309)
+                if (idModulo == 8 && idAplicacion == 800)
                 {
                     menuItems[MenuOpciones.Seguridad].Enabled = true;
                 }
